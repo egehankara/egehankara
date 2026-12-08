@@ -3,14 +3,3 @@
 </p>
 
 <p align="center"><sub><i>Fan content. Background © Team Salvato (Doki Doki Literature Club). Not affiliated with or endorsed by Team Salvato.</i></sub></p>
-
-<details>
-<summary>🇹🇷 Türkçe</summary>
-
-Merhaba, ben Egehan, bazı yerlerde XrayzacK. Bir yazılım lisesinde yazılım geliştirme okuyorum.
-
-Şu anda TÜBİTAK MAM'da staj yapıyorum. Fırsat buldukça bir şeyler üretip GitHub profilimi dolduruyorum.
-
-Arkadaşlarımla birlikte proje geliştirdiğim AM0 ekibinin de bir parçasıyım.
-
-</details>
